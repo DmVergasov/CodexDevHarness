@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Material Audit"
+  short_description: "Trace material costs and verify target shader performance"

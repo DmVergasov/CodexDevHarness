@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Project Discovery"
+  short_description: "Locate Unreal engines, targets and project tooling"
+

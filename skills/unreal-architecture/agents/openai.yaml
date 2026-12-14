@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Architecture"
+  short_description: "Design UE gameplay, lifetime, and plugin boundaries"
+  default_prompt: "Use $unreal-architecture to choose owners and test this gameplay design against lifecycle changes."

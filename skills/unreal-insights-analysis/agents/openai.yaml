@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Insights Analysis"
+  short_description: "Analyze Unreal Insights traces and frame hitches"

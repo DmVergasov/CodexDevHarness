@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Blueprint Inspection"
+  short_description: "Inspect Blueprint defaults, dependencies and bindings"

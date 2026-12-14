@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Feature Docs"
+  short_description: "Document Unreal gameplay scenarios and invariants"

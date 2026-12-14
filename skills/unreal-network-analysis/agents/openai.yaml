@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Network Analysis"
+  short_description: "Debug UE replication and RPCs with local captures"
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Code Review"
+  short_description: "Check UE requirements, regressions and test coverage"
+

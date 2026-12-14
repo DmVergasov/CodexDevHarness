@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Development"
+  short_description: "Implement UE changes with engine and lifecycle checks"
+

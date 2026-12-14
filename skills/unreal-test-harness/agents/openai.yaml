@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Test Harness"
+  short_description: "Write and verify isolated Unreal Engine automation tests"

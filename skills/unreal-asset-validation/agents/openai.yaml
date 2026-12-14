@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unreal Asset Validation"
+  short_description: "Propose, implement and test Unreal content validation rules"
